@@ -1,0 +1,20 @@
+{
+  "name": "warehouse-system",
+  "version": "1.0.0",
+  "description": "Curses",
+  "main": "dist/pl/console/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/pl/console/main.ts",
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^22.9.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "private": true
+}
